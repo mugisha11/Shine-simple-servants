@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shine Simple Servants | Restoring Hope, Empowering Lives, Transforming Communities</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="icon" type="image/png" href="images/logos.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Shine Simple Servants is a Christ-centered, servant leadership–driven organization restoring hope, empowering lives, and transforming communities through holistic development, education, and discipleship.">
+    <meta name="keywords" content="Shine Simple Servants, Christian NGO, child restoration, youth empowerment, teen mothers, discipleship, community development, Rwanda, Africa, nonprofit, charity, skills training, outreach, missions, Ubumuntu Therapy">
+    <meta name="author" content="Shine Simple Servants">
+    <meta property="og:title" content="Shine Simple Servants | Restoring Hope, Empowering Lives, Transforming Communities">
+    <meta property="og:description" content="Restoring, empowering, and discipling children, youth, and families to shine with hope and purpose in Christ.">
+    <meta property="og:image" content="https://shinesimpleservants.org/images/logos.png">
+    <meta property="og:url" content="https://shinesimpleservants.org/">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shine Simple Servants | Restoring Hope, Empowering Lives, Transforming Communities">
+    <meta name="twitter:description" content="Restoring, empowering, and discipling children, youth, and families to shine with hope and purpose in Christ.">
+    <meta name="twitter:image" content="https://shinesimpleservants.org/images/logos.png">
+    <style>
+        /* --- Global Styles & Variables --- */
+        :root {
+            --soft-pink: #FADADD;
+            --pale-pink: #F8E8E8;
+            --cream: #FFF8F0;
+            --gold: #B08D57;
+            --bright-gold: #C4A661;
+            --dark-grey: #4A4A4A;
+            --white: #FFFFFF;
+            --heading-font: 'Playfair Display', serif;
+            --body-font: 'Montserrat', sans-serif;
+            /* Program styling (defaults to gold palette) */
+            --program-color: var(--gold);
+            --program-color-contrast: var(--white);
+            --program-overlay: rgba(176,141,87,0.96);
+            --program-shadow: rgba(176,141,87,0.12);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body {
+            font-family: var(--body-font);
+            line-height: 1.6;
+            color: var(--dark-grey);
+            background-color: var(--cream);
+            overflow-x: hidden;
+        }
+        body.lightbox-open { overflow: hidden; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; width: 100%; }
+        h1, h2, h3 { font-family: var(--heading-font); color: var(--gold); margin-bottom: 0.8em; line-height: 1.3; }
+        h1 { font-size: 3rem; }
+        h2 { font-size: 2.2rem; text-align: center; margin-bottom: 1.5em; }
+        h3 { font-size: 1.4rem; color: var(--gold); }
+        p { margin-bottom: 1em; }
+        a { text-decoration: none; color: var(--gold); transition: color 0.3s ease; }
+        a:hover { color: var(--bright-gold); }
+        img { max-width: 100%; height: auto; display: block; }
+        .content-section { padding: 60px 0; }
+        .alt-bg { background-color: var(--pale-pink); }
+
+        /* --- CTA Button --- */
+        .cta-button { display: inline-block; background-color: var(--gold); color: var(--white); padding: 12px 25px; border-radius: 25px; font-family: var(--body-font); font-weight: bold; text-transform: uppercase; letter-spacing: 1px; border: none; cursor: pointer; transition: background-color 0.3s ease, transform 0.2s ease; text-align: center; font-size: 0.9rem; }
+        .cta-button:hover { background-color: var(--bright-gold); color: var(--white); transform: translateY(-2px); }
+
+        /* --- Header --- */
+        #main-header { background-color: rgba(255, 248, 240, 0.95); position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; padding: 10px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.05); transition: background-color 0.3s ease, padding 0.3s ease; }
+        #main-header.scrolled { background-color: var(--cream); box-shadow: 0 3px 8px rgba(0,0,0,0.1); padding: 8px 0; }
+        #main-header .container { display: flex; justify-content: space-between; align-items: center; }
+    .logo a { font-family: var(--heading-font); font-size: 1.6rem; font-weight: bold; color: var(--gold); font-style: italic; display: inline-flex; align-items: center; }
+    .logo img { height: 52px; width: auto; display: block; border-radius: 6px; }
+        .main-nav { display: block; }
+        .main-nav ul { list-style: none; display: flex; }
+        .main-nav li { margin-left: 20px; }
+        .main-nav a { color: var(--dark-grey); font-weight: bold; padding-bottom: 5px; position: relative; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.5px; }
+        .main-nav a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background-color: var(--gold); transition: width 0.3s ease; }
+        .main-nav a:hover::after, .main-nav a.active::after { width: 100%; }
+        .nav-button { padding: 8px 18px; font-size: 0.85rem; margin-left: 15px; }
+        #mobile-menu-toggle { display: none; background: none; border: none; cursor: pointer; padding: 10px; z-index: 1010; }
+        #mobile-menu-toggle span { display: block; width: 25px; height: 3px; background-color: var(--gold); margin: 5px 0; transition: all 0.3s ease-in-out; }
+        #mobile-menu-toggle.active span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+        #mobile-menu-toggle.active span:nth-child(2) { opacity: 0; }
+        #mobile-menu-toggle.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+        /* --- Hero Section --- */
+        #hero { background: url('images/hero-background.jpg') no-repeat center center/cover; min-height: 90vh; display: flex; justify-content: center; align-items: center; text-align: center; position: relative; color: var(--white); padding: 60px 20px; }
+        #hero::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.35); }
+        .hero-content { position: relative; z-index: 1; max-width: 800px; }
+        .hero-content h1 { color: var(--white); text-shadow: 2px 2px 4px rgba(0,0,0,0.5); font-size: 3.2rem; margin-bottom: 0.5em; }
+        .hero-content p { font-size: 1.1rem; margin-bottom: 1.5em; text-shadow: 1px 1px 3px rgba(0,0,0,0.4); max-width: 600px; margin-left: auto; margin-right: auto; }
+        .hero-button { padding: 14px 30px; font-size: 1rem; }
+
+        /* --- Services Section --- */
+        .services-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 25px; text-align: center; }
+        .service-item { background: var(--white); padding: 25px 15px; border-radius: 8px; box-shadow: 0 4px 15px rgba(176, 141, 87, 0.08); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .service-item:hover { transform: translateY(-5px); box-shadow: 0 6px 20px var(--program-shadow); }
+        .service-icon { width: 50px; height: 50px; margin: 0 auto 15px auto; }
+        .service-item h3 { margin-bottom: 0.5em; font-size: 1.3rem; }
+        .service-item p { font-size: 0.9rem; }
+    /* --- Service image hover overlay (shows inside the icon area) --- */
+    .service-image { position: relative; display: flex; justify-content: center; align-items: center; }
+    .service-image img { width: 64px; height: 64px; object-fit: contain; border-radius: 8px; }
+    .service-image .service-overlay { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(.95); opacity: 0; background: var(--program-overlay); color: var(--program-color-contrast); padding: 10px 12px; border-radius: 10px; min-width: 160px; max-width: 220px; text-align: center; transition: opacity 0.22s ease, transform 0.22s ease; pointer-events: none; box-shadow: 0 6px 18px rgba(0,0,0,0.12); }
+    .service-image .service-overlay h3 { margin: 0 0 6px 0; font-size: 1rem; color: #fff; }
+    .service-image .service-overlay p { margin: 0; font-size: 0.9rem; color: rgba(255,255,255,0.95); line-height: 1.3; }
+    .service-item:hover .service-image .service-overlay { opacity: 1; transform: translate(-50%, -50%) scale(1); pointer-events: auto; }
+
+        /* --- Image Gallery Section --- */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+        .gallery-item img { border-radius: 5px; transition: transform 0.3s ease, opacity 0.3s ease; cursor: pointer; aspect-ratio: 1 / 1; object-fit: cover; width: 100%; }
+        .gallery-item img:hover { opacity: 0.85; transform: scale(1.03); }
+
+        /* --- Testimonials Section --- */
+        .testimonial-slider { max-width: 750px; margin: 0 auto; padding: 0 50px; position: relative; overflow: hidden; }
+        .swiper-slide { background: var(--white); padding: 30px 35px; border-radius: 8px; text-align: center; box-shadow: 0 4px 15px rgba(176, 141, 87, 0.08); min-height: 180px; display: flex; flex-direction: column; justify-content: center; opacity: 0.5; transition: opacity 0.5s ease, box-shadow 0.5s ease; }
+        .swiper-slide-active { opacity: 1; box-shadow: 0 6px 20px rgba(176, 141, 87, 0.15); }
+        .testimonial-quote { font-style: italic; font-size: 1rem; margin-bottom: 1em; color: var(--dark-grey); position: relative; padding: 0 10px; }
+        .testimonial-quote::before, .testimonial-quote::after { font-family: var(--heading-font); color: var(--soft-pink); font-size: 2rem; position: absolute; line-height: 1; }
+        .testimonial-quote::before { content: '“'; left: -5px; top: -10px; }
+        .testimonial-quote::after { content: '”'; right: -5px; bottom: -15px; }
+        .customer-name { font-weight: bold; color: var(--gold); margin-top: 10px; font-family: var(--heading-font); font-size: 1rem; }
+        .swiper-pagination { position: relative; bottom: -10px !important; margin-top: 20px; }
+        .swiper-pagination-bullet { background-color: var(--soft-pink); opacity: 0.7; width: 10px; height: 10px; margin: 0 5px !important; }
+        .swiper-pagination-bullet-active { background-color: var(--gold); opacity: 1; }
+        .swiper-button-next, .swiper-button-prev { color: var(--gold); transition: color 0.3s ease; top: 50%; transform: translateY(-50%); width: calc(var(--swiper-navigation-size) / 44 * 27); height: var(--swiper-navigation-size); margin-top: -22px; }
+        .swiper-button-next:hover, .swiper-button-prev:hover { color: var(--bright-gold); }
+        .swiper-button-next::after, .swiper-button-prev::after { font-size: 1.6rem; }
+
+        /* --- Contact Section --- */
+        #contact { text-align: center; }
+        .contact-details { margin: 30px 0; line-height: 1.8; }
+        .contact-details p { margin-bottom: 0.5em; font-size: 0.95rem; }
+        .contact-button { margin-top: 20px; }
+
+        /* --- Footer --- */
+        footer { background-color: var(--pale-pink); color: var(--dark-grey); padding: 40px 0 20px 0; margin-top: 40px; }
+        .footer-content { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; margin-bottom: 30px; }
+        .footer-col { flex: 1; min-width: 180px; margin-bottom: 20px; }
+        .footer-col h4 { font-family: var(--heading-font); color: var(--gold); margin-bottom: 15px; font-size: 1.1rem; }
+        .footer-col ul { list-style: none; }
+        .footer-col li { margin-bottom: 8px; }
+        .footer-col a { color: var(--dark-grey); font-size: 0.9rem; }
+        .footer-col a:hover { color: var(--gold); }
+
+        /* CHANGE: Updated Social Icon Styles */
+        .social-icons a {
+            display: inline-block;
+            margin: 0 8px; /* Adjusted spacing */
+            margin-bottom: 5px;
+        }
+        .social-icons i { /* Style Font Awesome icons */
+            font-size: 1.6rem; /* Icon size */
+            color: var(--dark-grey);
+            transition: color 0.3s ease;
+            vertical-align: middle;
+        }
+        .social-icons a:hover i { /* Icon hover color */
+            color: var(--gold);
+        }
+        /* Removed old .social-icons img styles */
+
+        .footer-bottom { text-align: center; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--soft-pink); font-size: 0.85rem; }
+
+        /* --- Scroll Animations --- */
+        .fade-in-hidden { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+        .fade-in-visible { opacity: 1; transform: translateY(0); }
+
+        /* --- Lightbox Styles --- */
+        .lightbox { display: none; position: fixed; z-index: 1100; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0, 0, 0, 0.85); justify-content: center; align-items: center; opacity: 0; visibility: hidden; transition: opacity 0.4s ease, visibility 0s linear 0.4s; }
+        .lightbox.active { display: flex; visibility: visible; opacity: 1; transition: opacity 0.4s ease; }
+        .lightbox-content { margin: auto; display: block; max-width: 85%; max-height: 85vh; width: auto; height: auto; animation: zoomIn 0.4s ease; }
+        @keyframes zoomIn { from { transform: scale(0.8); opacity: 0;} to { transform: scale(1); opacity: 1;} }
+        .lightbox-close { position: absolute; top: 20px; right: 35px; color: #f1f1f1; font-size: 40px; font-weight: bold; transition: 0.3s; cursor: pointer; line-height: 1; }
+        .lightbox-close:hover, .lightbox-close:focus { color: #bbb; text-decoration: none; }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 992px) { /* Tablet */
+            h1 { font-size: 2.8rem; } h2 { font-size: 2rem; } .hero-content h1 { font-size: 3rem; } .hero-content p { font-size: 1rem; } .gallery-grid { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); } .testimonial-slider { padding: 0 40px; }
+        }
+        @media (max-width: 768px) { /* Mobile */
+            html { font-size: 15px; } h1 { font-size: 2.2rem; } h2 { font-size: 1.8rem; } .hero-content h1 { font-size: 2.5rem; }
+            #main-header .container { flex-direction: row; } #mobile-menu-toggle { display: block; }
+            .main-nav { display: none; position: absolute; top: 100%; left: 0; width: 100%; background-color: rgba(255, 248, 240, 0.98); box-shadow: 0 5px 10px rgba(0,0,0,0.1); padding-top: 10px; padding-bottom: 10px; }
+            .main-nav.mobile-nav-active { display: block; } .main-nav ul { flex-direction: column; width: 100%; } .main-nav li { margin: 0; width: 100%; border-bottom: 1px solid var(--pale-pink); } .main-nav li:last-child { border-bottom: none; } .main-nav a { display: block; padding: 15px 20px; text-align: center; width: 100%; font-size: 1rem; } .main-nav a::after { display: none; } .main-nav a:hover { background-color: var(--pale-pink); } .nav-button { display: none; }
+            .services-container { grid-template-columns: 1fr; } .gallery-grid { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; } .testimonial-slider { padding: 0 15px; } .swiper-button-next, .swiper-button-prev { transform: scale(0.8) translateY(-50%); } .swiper-button-next { right: 5px; } .swiper-button-prev { left: 5px; }
+            .footer-content { flex-direction: column; text-align: center; } .footer-col { margin-bottom: 20px; min-width: unset; } .social-icons { justify-content: center; }
+            .lightbox-close { font-size: 30px; top: 15px; right: 20px; } .lightbox-content { max-width: 90%; max-height: 80vh; }
+        }
+
+    /* --- Partners Section --- */
+    /* Ensure program headings use the program color (overrides global h3) */
+    .service-item h3 { color: var(--program-color); }
+    .partners-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 20px; align-items: center; justify-items: center; margin-top: 10px; }
+    .partner-item { background: var(--white); padding: 18px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); display:flex; align-items:center; justify-content:center; width:100%; height:84px; }
+    .partner-item img { max-height: 56px; max-width: 100%; object-fit:contain; display:block; }
+    .partners-intro { text-align:center; max-width:800px; margin:0 auto 24px; color:var(--dark-grey); }
+    .visually-hidden { position: absolute !important; height: 1px; width: 1px; overflow: hidden; clip: rect(1px, 1px, 1px, 1px); white-space: nowrap; }
+    .mt-30 { margin-top: 30px; }
+    /* --- Map Responsive --- */
+    .map-responsive { position: relative; overflow: hidden; padding-top: 56.25%; /* 16:9 aspect */ margin-top: 18px; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+    .map-responsive iframe { position: absolute; top:0; left:0; width:100%; height:100%; border:0; }
+    .cta-secondary { background: #ffffff; color: var(--gold); border: 1px solid var(--gold); margin-left: 12px; }
+    .map-link { margin-top: 10px; font-size: 0.95rem; display: block; }
+        /* --- Contact Section Styles --- */
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+        .contact-card { background: var(--white); padding: 24px; border-radius: 10px; box-shadow: 0 6px 18px rgba(16,16,16,0.06); }
+        .contact-card h3 { margin-top: 0; margin-bottom: 8px; font-size: 1.2rem; }
+        .contact-card .muted { color: #666; margin-bottom: 12px; }
+        .contact-list { list-style: none; padding: 0; margin: 0 0 16px 0; }
+        .contact-list li { padding: 8px 0; border-bottom: 1px dashed #f3eaea; color: var(--dark-grey); }
+        .contact-list li strong { color: var(--gold); margin-right: 8px; }
+        .contact-ctas { margin-top: 12px; }
+
+        @media (max-width: 880px) {
+            .contact-grid { grid-template-columns: 1fr; }
+            .partner-item, .contact-card { width: 100%; }
+            .cta-secondary { margin-left: 8px; }
+        }
+        @media (max-width: 480px) { /* Small Mobile */
+            html { font-size: 14px; } h1 { font-size: 2rem; } h2 { font-size: 1.6rem; } .hero-content h1 { font-size: 2rem; } .hero-content p { font-size: 0.9rem; } .cta-button { padding: 10px 20px; font-size: 0.85rem; } .hero-button { padding: 12px 25px; font-size: 0.9rem; } .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 5px; } .swiper-slide { padding: 20px 25px; } .testimonial-quote { font-size: 0.9rem; } .swiper-button-next, .swiper-button-prev { display: none; } .testimonial-slider { padding: 0 5px; } .swiper-pagination { margin-top: 10px; bottom: -5px !important;}
+             /* Ensure social icons have enough spacing */
+            .social-icons a { margin: 0 10px; }
+            .social-icons i { font-size: 1.8rem; } /* Slightly larger icons on mobile might look good */
+        }
+
+    </style>
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="container">
+            <div class="logo"><a href="#"><img src="images/logo.jpg" alt="Shine Simple Servants logo"> <span class="visually-hidden">Shine Simple Servants</span></a></div>
+            <button id="mobile-menu-toggle" aria-label="Toggle Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <nav class="main-nav" id="main-navigation">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#vision">Vision</a></li>
+                    <li><a href="#mission">Mission</a></li>
+                    <li><a href="#goals">Core Goals</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+             <!-- <a href="#contact" class="cta-button nav-button"></a> -->
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Shine Simple Servants</h1>
+            <p>Christ-centered, servant leadership–driven organization bringing hope, healing, and transformation to vulnerable children, youth, and families through holistic development.</p>
+            <a href="#contact" class="cta-button hero-button">Donate / Get Involved</a>
+        </div>
+    </section>
+
+    <section id="partners" class="content-section">
+        <div class="container fade-in-hidden">
+            <h2>Our Partners</h2>
+            <p class="partners-intro">We partner with churches, organizations, and individuals who share our vision of restoring and empowering vulnerable children, youth, and families.</p>
+            <div class="partners-grid">
+                <div class="partner-item"><img src="images/logo.jpg" alt="Shine Simple Servants"/></div>
+                <div class="partner-item"><img src="https://2.bp.blogspot.com/-V9dcONVtrH4/VZisyupoYvI/AAAAAAAAAWY/ayFkfuWpdks/s1600/ipyg_post1.jpg" alt="Rwanda Partner"/></div>
+    
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="content-section">
+        <div class="container fade-in-hidden">
+             <h2>About Us</h2>
+             <p>Shine Simple Servants (SHINE) is a Christ-centered, servant leadership–driven organization founded to bring hope, healing, and transformation to vulnerable children, youth, and families. We focus on holistic development through education, life skills, discipleship, and community empowerment.</p>
+        </div>
+    </section>
+
+    <section id="vision" class="content-section alt-bg">
+        <div class="container fade-in-hidden">
+            <h2>Vision</h2>
+            <p>To raise generations of restored and empowered children, youth, and families who shine with dignity, hope, and purpose in Christ.</p>
+        </div>
+    </section>
+
+    <section id="mission" class="content-section">
+        <div class="container fade-in-hidden">
+            <h2>Mission</h2>
+            <p>To serve communities with compassion and excellence by providing practical support, discipleship, skills development, and empowerment programs that restore lives and equip people to live productive and God-centered lives.</p>
+        </div>
+    </section>
+
+    <section id="goals" class="content-section alt-bg">
+        <div class="container fade-in-hidden">
+            <h2>Core Goals</h2>
+            <ol>
+                <li><strong>Restoration:</strong> Support vulnerable children, street children, and teen mothers to regain dignity and stability.</li>
+                <li><strong>Empowerment:</strong> Provide skills, education, and opportunities for youth and families to become self-reliant.</li>
+                <li><strong>Discipleship:</strong> Build strong faith foundations and servant leaders who impact their communities positively.</li>
+                <li><strong>Community Development:</strong> Foster sustainable initiatives that uplift communities spiritually, socially, and economically.</li>
+                <li><strong>Advocacy & Partnership:</strong> Mobilize churches, individuals, and institutions to stand together for the vulnerable.</li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="programs" class="content-section alt-bg">
+        <div class="container">
+            <h2>Our Programs</h2>
+            <div class="services-container">
+                <div class="service-item fade-in-hidden">
+                    <div class="service-image"><img src="images/icon-facial.png" alt="Home of Peace" class="service-icon">
+                        <div class="service-overlay" aria-hidden="true"><h3>Home of Peace</h3><p>Providing shelter, discipleship, education and reintegration support for former street children.</p></div>
+                    </div>
+                    <h3>Home of Peace (Child Restoration Program)</h3>
+                    <p>A safe place for former street children—providing shelter, discipleship, education, and guidance to help them reintegrate into society.</p>
+                </div>
+                <div class="service-item fade-in-hidden">
+                    <div class="service-image"><img src="images/icon-massage.png" alt="Teen Mothers Empowerment" class="service-icon">
+                        <div class="service-overlay" aria-hidden="true"><h3>Teen Mothers Empowerment</h3><p>Training, mentorship and vocational skills to help young mothers provide for their families.</p></div>
+                    </div>
+                    <h3>Teen Mothers Empowerment</h3>
+                    <p>Training, education, and mentorship for young mothers, equipping them with vocational skills to provide for themselves and their children.</p>
+                </div>
+                <div class="service-item fade-in-hidden">
+                    <div class="service-image"><img src="images/icon-nails.png" alt="Life Skills & Vocational Training" class="service-icon">
+                        <div class="service-overlay" aria-hidden="true"><h3>Life Skills & Vocational Training</h3><p>Short vocational courses to equip youth and women with practical skills for sustainable livelihoods.</p></div>
+                    </div>
+                    <h3>Life Skills & Vocational Training</h3>
+                    <p>Short courses (hairdressing, tailoring, hospitality, etc.) to help youth and women build sustainable income.</p>
+                </div>
+                <div class="service-item fade-in-hidden">
+                    <div class="service-image"><img src="images/icon-hair.png" alt="Football & Sports Ministry" class="service-icon">
+                        <div class="service-overlay" aria-hidden="true"><h3>Football & Sports Ministry</h3><p>Sports-based discipleship and mentoring to build character, teamwork and faith.</p></div>
+                    </div>
+                    <h3>Football & Sports Ministry</h3>
+                    <p>Using sports as a tool to disciple and mentor young people, encouraging discipline, teamwork, and faith growth.</p>
+                </div>
+            </div>
+            <div class="services-container mt-30">
+                <div class="service-item fade-in-hidden">
+                    <div class="service-image"><img src="images/icon-facial.png" alt="Ubumuntu Therapy Initiative" class="service-icon">
+                        <div class="service-overlay" aria-hidden="true"><h3>Ubumuntu Therapy Initiative</h3><p>Holistic restoration using art, therapy and community support for recovery.</p></div>
+                    </div>
+                    <h3>Ubumuntu Therapy Initiative</h3>
+                    <p>A holistic restoration program for alcohol- and drug-addicted youth and adults, using art, talk therapy, and community support.</p>
+                </div>
+                <div class="service-item fade-in-hidden">
+                    <div class="service-image"><img src="images/icon-massage.png" alt="Community Outreach & Missions" class="service-icon">
+                        <div class="service-overlay" aria-hidden="true"><h3>Community Outreach & Missions</h3><p>Evangelism, health awareness and family support initiatives serving local communities.</p></div>
+                    </div>
+                    <h3>Community Outreach & Missions</h3>
+                    <p>Serving local communities through evangelism, health awareness, and family support programs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="content-section">
+        <div class="container">
+            <h2>Stories of Impact</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in-hidden"><img src="images/gallery-1.jpg" alt="Testimony or update 1"></div>
+                <div class="gallery-item fade-in-hidden"><img src="images/gallery-2.jpg" alt="Testimony or update 2"></div>
+                <div class="gallery-item fade-in-hidden"><img src="images/gallery-3.jpg" alt="Testimony or update 3"></div>
+                <div class="gallery-item fade-in-hidden"><img src="images/gallery-4.jpg" alt="Testimony or update 4"></div>
+                <div class="gallery-item fade-in-hidden"><img src="images/gallery-5.jpg" alt="Testimony or update 5"></div>
+                <div class="gallery-item fade-in-hidden"><img src="images/gallery-6.jpg" alt="Testimony or update 6"></div>
+                <div class="gallery-item fade-in-hidden"><img src="images/gallery-7.jpg" alt="Testimony or update 7"></div>
+                <div class="gallery-item fade-in-hidden"><img src="images/gallery-8.jpg" alt="Testimony or update 8"></div>
+                <div class="gallery-item fade-in-hidden"><img src="images/gallery-9.jpg" alt="Testimony or update 9"></div>
+                <div class="gallery-item fade-in-hidden"><img src="images/gallery-10.jpg" alt="Testimony or update 10"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="content-section alt-bg">
+        <div class="container">
+            <h2>Stories of Impact</h2>
+            <div class="swiper-container testimonial-slider fade-in-hidden">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><blockquote class="testimonial-quote">"SHINE helped me find hope and a new beginning after living on the streets."</blockquote><p class="customer-name">- Former Street Child</p></div>
+                    <div class="swiper-slide"><blockquote class="testimonial-quote">"The skills I learned as a teen mother changed my life and my child's future."</blockquote><p class="customer-name">- Teen Mother Beneficiary</p></div>
+                    <div class="swiper-slide"><blockquote class="testimonial-quote">"Through SHINE's discipleship, I discovered my purpose and now serve my community."</blockquote><p class="customer-name">- Youth Leader</p></div>
+                    <div class="swiper-slide"><blockquote class="testimonial-quote">"The Ubumuntu Therapy Initiative gave me a second chance at life."</blockquote><p class="customer-name">- Program Participant</p></div>
+                </div>
+                <div class="swiper-pagination"></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div>
+            </div>
+        </div>
+    </section>
+
+     <section id="contact" class="content-section">
+            <div class="container fade-in-hidden">
+                <h2>Contact & Location</h2>
+                <p class="partners-intro">Easy access to reach us for partnerships or support. We welcome your questions, involvement, and support!</p>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h3>Get in touch</h3>
+                        <p class="muted">We're here to partner with you. Reach out for partnerships, volunteering, or donations.</p>
+                        <ul class="contact-list">
+                            <li><strong>Email:</strong> <a href="mailto:info@shinesimpleservants.org">info@shinesimpleservants.org</a></li>
+                            <li><strong>Phone:</strong> <a href="tel:+250700000000">+250 700 000 000</a> <!-- replace with real number --></li>
+                            <li><strong>Location:</strong> [City, Country] <!-- replace with address --></li>
+                        </ul>
+
+                        <div class="contact-ctas">
+                            <a class="cta-button" href="#">Donate</a>
+                            <a class="cta-button cta-secondary" href="#">Get Involved</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>Find us on the map</h3>
+                        <div class="map-responsive">
+                            <iframe title="Shine Simple Servants location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15955.123456789012!2d29.873888!3d-1.944444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTCsMDUnNTAuMCJTIDI5wrA1MyczMC4wIlc!5e0!3m2!1sen!2s!4v0000000000000" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                        <p class="map-link"><a href="https://www.google.com/maps/place/Complex+house+Kabeza+Muhanga+Chez+Jacques/@-2.0784726,29.7514812,7478m/am=t/data=!3m2!1e3!4b1!4m6!3m5!1s0x19dccb002fe3bb27:0x2cd842de4bfdc10d!8m2!3d-2.0784727!4d29.7720808!16s%2Fg%2F11yfj34mjm!5m1!1e4?entry=ttu&g_ep=EgoyMDI1MTAwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Open in Google Maps</a></p>
+                    </div>
+                </div>
+            </div>
+     </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Shine Simple Servants</h4>
+                    <p>Restoring, empowering, and discipling children, youth, and families to shine with hope and purpose in Christ.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#vision">Vision</a></li>
+                        <li><a href="#mission">Mission</a></li>
+                        <li><a href="#goals">Core Goals</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#gallery">Stories of Impact</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+                        </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Shine Simple Servants. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="lightbox-modal" class="lightbox">
+        <span class="lightbox-close" aria-label="Close image view">&times;</span>
+        <img class="lightbox-content" id="lightbox-image" src="" alt="Large gallery image view">
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+
+            // Sticky Header
+            const header = document.getElementById('main-header');
+            if (header) {
+                const stickyOffset = header.offsetTop > 0 ? header.offsetTop : 60;
+                window.addEventListener('scroll', function() { header.classList.toggle("scrolled", window.pageYOffset > stickyOffset); }, { passive: true });
+            } else { console.warn("Header element not found."); }
+
+            // Mobile Nav Toggle
+            const menuToggle = document.getElementById('mobile-menu-toggle');
+            const mainNav = document.getElementById('main-navigation');
+            if (menuToggle && mainNav) {
+                menuToggle.addEventListener('click', () => {
+                    const isExpanded = mainNav.classList.toggle('mobile-nav-active');
+                    menuToggle.classList.toggle('active');
+                    menuToggle.setAttribute('aria-expanded', isExpanded);
+                });
+                mainNav.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        if (mainNav.classList.contains('mobile-nav-active')) {
+                            mainNav.classList.remove('mobile-nav-active');
+                            menuToggle.classList.remove('active');
+                            menuToggle.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+                });
+            } else { console.warn("Mobile menu elements not found."); }
+
+            // Testimonial Slider
+            if (typeof Swiper !== 'undefined') {
+                try {
+                    new Swiper('.testimonial-slider', {
+                        loop: true, autoplay: { delay: 5500, disableOnInteraction: true }, slidesPerView: 1, spaceBetween: 30, grabCursor: true,
+                        pagination: { el: '.swiper-pagination', clickable: true }, navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' }, watchSlidesProgress: true,
+                    });
+                } catch (e) { console.error("Swiper init failed:", e); }
+            } else { console.warn("Swiper library not found."); }
+
+            // Footer Year
+            const yearSpan = document.getElementById('current-year');
+            if (yearSpan) { yearSpan.textContent = new Date().getFullYear(); }
+
+            // Scroll Animations
+            const animatedElements = document.querySelectorAll('.fade-in-hidden');
+            if ("IntersectionObserver" in window) {
+                const observer = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('fade-in-visible'); entry.target.classList.remove('fade-in-hidden'); observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1 });
+                animatedElements.forEach(el => { observer.observe(el); });
+            } else { animatedElements.forEach(el => { el.classList.remove('fade-in-hidden'); el.classList.add('fade-in-visible'); }); }
+
+            // Lightbox
+            const lightboxModal = document.getElementById('lightbox-modal');
+            const lightboxImage = document.getElementById('lightbox-image');
+            const closeButton = document.querySelector('.lightbox-close');
+            const galleryImages = document.querySelectorAll('.gallery-item img');
+            if (lightboxModal && lightboxImage && closeButton && galleryImages.length > 0) {
+                const openLightbox = (imgSrc, imgAlt) => { lightboxImage.src = imgSrc; lightboxImage.alt = imgAlt; lightboxModal.classList.add('active'); document.body.classList.add('lightbox-open'); };
+                const closeLightbox = () => { lightboxModal.classList.remove('active'); document.body.classList.remove('lightbox-open'); setTimeout(() => { lightboxImage.src = ""; lightboxImage.alt = ""; }, 400); };
+                galleryImages.forEach(image => { image.addEventListener('click', (e) => { e.preventDefault(); openLightbox(image.src, image.alt); }); });
+                closeButton.addEventListener('click', closeLightbox);
+                lightboxModal.addEventListener('click', (e) => { if (e.target === lightboxModal) { closeLightbox(); } });
+                document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && lightboxModal.classList.contains('active')) { closeLightbox(); } });
+            } else { console.warn("Lightbox elements not found."); }
+
+        });
+    </script>
+
+    <script>
+        // Attempt to extract a dominant/average color from images/logo.jpg and apply it to program styles.
+        (function applyLogoColors(){
+            const logoPath = 'images/logo.jpg';
+            const img = new Image();
+            img.crossOrigin = 'anonymous';
+            img.src = logoPath + (logoPath.indexOf('?') === -1 ? '?' + Date.now() : '&' + Date.now()); // cache-bust in dev
+            img.onload = function() {
+                try {
+                    const canvas = document.createElement('canvas');
+                    const ctx = canvas.getContext('2d');
+                    const w = canvas.width = Math.min(120, img.width);
+                    const h = canvas.height = Math.min(120, img.height);
+                    ctx.drawImage(img, 0, 0, w, h);
+                    const data = ctx.getImageData(0,0,w,h).data;
+                    let r=0,g=0,b=0,count=0;
+                    for(let i=0;i<data.length;i+=4){
+                        const alpha = data[i+3];
+                        if(alpha < 125) continue; // ignore transparent
+                        r += data[i]; g += data[i+1]; b += data[i+2]; count++;
+                    }
+                    if(count === 0) throw new Error('no pixels');
+                    r = Math.round(r/count); g = Math.round(g/count); b = Math.round(b/count);
+                    const programColor = `rgb(${r}, ${g}, ${b})`;
+                    // Create overlay color with some opacity and a shadow variant
+                    const overlay = `rgba(${Math.round(r*0.9)}, ${Math.round(g*0.9)}, ${Math.round(b*0.9)}, 0.92)`;
+                    const shadow = `rgba(${r}, ${g}, ${b}, 0.12)`;
+                    // Determine contrast color (white or dark) using luminance
+                    const luminance = (0.2126*r + 0.7152*g + 0.0722*b)/255;
+                    const contrast = luminance > 0.6 ? '#222' : '#fff';
+                    document.documentElement.style.setProperty('--program-color', programColor);
+                    document.documentElement.style.setProperty('--program-overlay', overlay);
+                    document.documentElement.style.setProperty('--program-color-contrast', contrast);
+                    document.documentElement.style.setProperty('--program-shadow', shadow);
+                } catch (err) {
+                    // fail silently - defaults stay in CSS
+                    console.warn('Could not sample logo colors:', err);
+                }
+            };
+            img.onerror = function() { console.warn('Logo image failed to load for color sampling:', logoPath); };
+        })();
+    </script>
+
+</body>
+</html>
